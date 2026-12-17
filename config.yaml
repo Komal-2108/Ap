@@ -1,0 +1,45 @@
+project:
+  name: "Citizen Service Segmentation Study"
+  organization: "Delhi Municipal Corporation IT Cell (Fictional Case Study)"
+  program: "YuvaIntern - E-Governance Data Analytics Specialist Internship"
+  random_seed: 42
+  reference_date: "2025-12-31"
+
+paths:
+  raw_data: "data/raw/citizen_service_requests_raw.parquet"
+  raw_data_csv_sample: "data/raw/citizen_service_requests_sample.csv"
+  cleaned_data: "data/processed/citizen_service_requests_cleaned.parquet"
+  entity_features: "data/processed/entity_features.parquet"
+  entity_rfm: "data/processed/entity_rfm_segments.parquet"
+  entity_kmeans: "data/processed/entity_kmeans_segments.parquet"
+  entity_final: "data/processed/entity_final_segments.parquet"
+  period1_final: "data/processed/period1_segments.parquet"
+  period2_final: "data/processed/period2_segments.parquet"
+  migration_matrix: "outputs/tables/segment_migration_matrix.csv"
+  models_dir: "models"
+  charts_dir: "outputs/charts"
+  tables_dir: "outputs/tables"
+  reports_dir: "outputs/reports"
+  docs_dir: "docs"
+
+data_generation:
+  n_records: 800000
+  start_date: "2024-01-01"
+  end_date: "2025-12-31"
+  duplicate_rate: 0.015
+  missing_closure_open_rate: 0.08
+  missing_closure_closed_anomaly_rate: 0.012
+  office_rename_date: "2025-04-01"
+  outlier_rate: 0.01
+
+preprocessing:
+  winsorize_upper_quantile: 0.995
+  max_valid_tat_days: 365
+  min_valid_tat_days: 0
+
+segmentation:
+  entity_grain: "office_code_service_type"
+  rfm_quantiles: 4
+  kmeans_k_range: [2, 3, 4, 5, 6, 7, 8]
+  min_segment_share_pct: 5.0
+  period_split_date: "2025-01-01"

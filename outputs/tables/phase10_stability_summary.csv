@@ -1,0 +1,5 @@
+segment_name,p1_entities,retained_entities,migrated_out_entities,retention_rate_pct,stability_classification
+Operationally Challenged Units,61,61,0,100.0,Stable
+High-Efficiency Core Units,73,71,2,97.26,Stable
+Low-Engagement Niche Units,161,153,8,95.03,Stable
+Emerging Digital Growers,101,94,7,93.07,Stable

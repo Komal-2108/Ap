@@ -1,0 +1,36 @@
+{
+  "n_segments": 5,
+  "min_segment_pct": 4.8,
+  "segments": [
+    {
+      "rfm_segment": "Core High-Demand Priority",
+      "entity_count": 179,
+      "entity_pct": 45.2,
+      "volume_pct": 68.73
+    },
+    {
+      "rfm_segment": "Consistent Mid-Tier Performers",
+      "entity_count": 65,
+      "entity_pct": 16.41,
+      "volume_pct": 11.64
+    },
+    {
+      "rfm_segment": "Low-Engagement / Sporadic Services",
+      "entity_count": 114,
+      "entity_pct": 28.79,
+      "volume_pct": 11.05
+    },
+    {
+      "rfm_segment": "High-Volume Routine Services",
+      "entity_count": 19,
+      "entity_pct": 4.8,
+      "volume_pct": 4.68
+    },
+    {
+      "rfm_segment": "High-Priority Selective Services",
+      "entity_count": 19,
+      "entity_pct": 4.8,
+      "volume_pct": 3.9
+    }
+  ]
+}

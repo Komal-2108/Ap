@@ -1,0 +1,6 @@
+grain,n_entities,avg_requests_per_entity,suitability
+District,11,71550.5,Too coarse (11 units); hides intra-district office & service variation.
+Department,6,131175.8,Too coarse (6 units); cannot support cluster differentiation.
+Office,33,23850.2,Moderate (33 units); mixes fast certificates with slow building approvals.
+Service Type,12,65587.9,Too coarse (12 units); masks underperforming zonal offices.
+Office x Service Type (Selected),396,1987.5,"Optimal operational grain (396 units): pinpoints exact service bottlenecks at specific zonal offices with ~1,990 requests/unit."

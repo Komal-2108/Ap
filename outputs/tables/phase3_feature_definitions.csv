@@ -1,0 +1,18 @@
+feature_name,category,definition
+entity_id,Identifier,Unique Service Delivery Unit key: office_code | service_type.
+recency_days,RFM - Recency,Days elapsed between the entity's latest service request and period reference date.
+frequency,RFM - Frequency,Total citizen service requests received by the entity during the period.
+total_operational_value,RFM - Value Proxy,Sum of operational service_value index (derived from priority tier & digital channel; NOT financial revenue).
+avg_operational_value,Operational Value,Mean operational service_value per request.
+request_growth_rate,Demand Dynamics,Relative change in request volume from first half to second half of the period.
+monthly_demand_avg,Demand Volume,Mean monthly request volume across active months in the period.
+seasonal_demand_ratio,Seasonality,Ratio of peak quarterly request count to mean quarterly request count.
+avg_turnaround_time,Efficiency,Mean valid Winsorized turnaround time (days) for terminal resolved requests.
+median_turnaround_time,Efficiency,"Median valid turnaround time (days), robust to right-skewed tail."
+p90_turnaround_time,Efficiency Tail,90th percentile turnaround time (days) capturing service delay tail risk.
+sla_breach_rate,Compliance,Share of requests exceeding the service's mandated sla_days threshold.
+grievance_rate,Citizen Friction,Share of requests generating a citizen escalation/grievance.
+grievance_closure_rate,Responsiveness,Share of lodged grievances successfully closed.
+pending_request_rate,Backlog,Share of requests currently Open or Pending.
+service_completion_rate,Throughput,Share of requests reaching Closed status.
+digital_adoption_rate,Channel Mix,Share of requests submitted via Web Portal or Mobile App.

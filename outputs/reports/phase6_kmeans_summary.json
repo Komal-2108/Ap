@@ -1,0 +1,59 @@
+{
+  "optimal_k": 4,
+  "cluster_name_map": {
+    "3": "Operationally Challenged Units",
+    "2": "Emerging Digital Growers",
+    "1": "Low-Engagement Niche Units",
+    "0": "High-Efficiency Core Units"
+  },
+  "pca_explained_variance_pct": [
+    39.97,
+    19.3
+  ],
+  "best_silhouette": 0.3356,
+  "candidate_features": [
+    "frequency",
+    "total_operational_value",
+    "avg_operational_value",
+    "request_growth_rate",
+    "seasonal_demand_ratio",
+    "avg_turnaround_time",
+    "median_turnaround_time",
+    "sla_breach_rate",
+    "grievance_rate",
+    "grievance_closure_rate",
+    "pending_request_rate",
+    "digital_adoption_rate"
+  ],
+  "selected_features": [
+    "frequency",
+    "avg_operational_value",
+    "request_growth_rate",
+    "seasonal_demand_ratio",
+    "median_turnaround_time",
+    "sla_breach_rate",
+    "grievance_rate",
+    "grievance_closure_rate",
+    "pending_request_rate",
+    "digital_adoption_rate"
+  ],
+  "dropped_collinear": [
+    {
+      "dropped": "total_operational_value",
+      "kept": "frequency",
+      "abs_corr": 0.9607
+    },
+    {
+      "dropped": "avg_turnaround_time",
+      "kept": "median_turnaround_time",
+      "abs_corr": 0.9974
+    }
+  ],
+  "log1p_transformed_features": [
+    "frequency",
+    "median_turnaround_time",
+    "grievance_rate",
+    "pending_request_rate",
+    "digital_adoption_rate"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "initial_rows": 800000,
+  "cleaned_rows": 787055,
+  "rows_removed_total": 12945,
+  "removal_pct": 1.62,
+  "legacy_office_codes_harmonized": 99689,
+  "closed_without_date_reclassified": 8277,
+  "invalid_raw_tat_fixed": 3168,
+  "iqr_tat_outliers_flagged": 47078,
+  "winsorization_cap_days": 139.0,
+  "unique_districts_clean": 11,
+  "unique_departments_clean": 6,
+  "unique_services_clean": 12,
+  "unique_offices_clean": 33,
+  "status_distribution": {
+    "Closed": 673093,
+    "Pending": 50101,
+    "Open": 27023,
+    "Rejected": 24375,
+    "Cancelled": 12463
+  }
+}

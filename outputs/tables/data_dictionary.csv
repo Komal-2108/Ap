@@ -1,0 +1,18 @@
+column_name,dtype,description,unit_or_domain
+request_id,string,"Unique citizen service request identifier (e.g., DMC-2024-1000000).",None (Primary Key)
+citizen_id,string,Anonymized citizen identifier (CIT-XXXXXX). No real PII.,Anonymized ID
+service_type,string,Specific municipal citizen service requested (12 core service types).,Categorical
+department,string,Municipal department responsible for delivering the service (6 departments).,Categorical
+office_code,string,Zonal office identifier; includes 6 legacy codes used prior to 2025-04-01.,Categorical
+district,string,Delhi administrative district (11 districts).,Categorical
+request_date,date/string,Date the citizen submitted the service request (mixed string formats in raw).,Date
+closure_date,date/string,Date the request reached terminal resolution (missing for Open/Pending).,Date
+turnaround_time,float,Days elapsed between request submission and closure.,Days
+service_status,string,Current workflow status (messy free-text in raw; standardized in Phase 2).,Categorical
+application_channel,string,"Submission channel (Web Portal, Mobile App, CSC Center, Walk-in, Helpline 1533).",Categorical
+grievance_flag,int (0/1),"Indicator (1 = citizen lodged a follow-up grievance/escalation, 0 = none).",Binary Flag
+grievance_closed,float (0/1/NaN),"Whether lodged grievance was resolved (1 = yes, 0 = no, NaN = no grievance).",Binary Flag
+sla_days,int,Mandated Service Level Agreement turnaround threshold for the service type.,Days
+sla_breached,int (0/1),"Indicator (1 = turnaround/elapsed time exceeded sla_days, 0 = within SLA).",Binary Flag
+service_priority,string,"Operational priority tier (Critical, High, Medium, Low).",Ordinal
+service_value,float,Operational service value proxy (derived from priority weight & digital channel; NOT financial revenue).,Index Score

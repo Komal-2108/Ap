@@ -1,0 +1,10 @@
+{
+  "selected_final_method": "K-Means Clustering",
+  "rfm_silhouette": -0.0316,
+  "kmeans_silhouette": 0.3356,
+  "rfm_meaningful_kpis": 3,
+  "kmeans_meaningful_kpis": 9,
+  "rfm_min_segment_pct": 4.8,
+  "kmeans_min_segment_pct": 15.4,
+  "n_final_segments": 4
+}

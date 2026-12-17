@@ -1,0 +1,8 @@
+criterion,rfm_segmentation,kmeans_clustering
+Number of Segments,5,4
+Min Segment Size (%),4.8,15.4
+Behavioral Feature Silhouette Score,-0.0316,0.3356
+"Meaningfully Different KPIs (out of 9, p<0.01 & eta^2>=0.06)",3,9
+Operational Bottleneck Isolation,Limited (groups high-demand efficient & SLA-breaching units together),High (explicitly isolates Operationally Challenged vs High-Efficiency Core)
+Interpretability & Rule Transparency,Very High (explicit R/F/V score thresholds),High (clear centroid KPI profiles & PCA projection)
+Implementation Complexity,Low (SQL/quantile rules),Moderate (scaling + Joblib model scoring)

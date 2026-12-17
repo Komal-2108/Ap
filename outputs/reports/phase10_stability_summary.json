@@ -1,0 +1,14 @@
+{
+  "total_entities_compared": 396,
+  "retained_entities": 379,
+  "migrated_entities": 17,
+  "kmeans_retention_rate_pct": 95.71,
+  "kmeans_migration_rate_pct": 4.29,
+  "rfm_retention_rate_pct": 79.8,
+  "most_stable_segment": "Operationally Challenged Units",
+  "most_stable_retention_pct": 100.0,
+  "least_stable_segment": "Emerging Digital Growers",
+  "least_stable_retention_pct": 93.07,
+  "highest_migration_district": "South East",
+  "highest_migration_district_pct": 8.33
+}

@@ -1,0 +1,7 @@
+step,rows_before,rows_after,rows_affected_or_removed,details
+1_remove_invalid_pk_or_service,800000,799360,640,Removed records with null request_id or UNKNOWN service_type
+2_parse_and_validate_dates,799360,799037,323,Parsed mixed date formats and removed unparseable/future request_dates
+3_harmonize_categories_and_offices,799037,799037,0,Standardized districts/channels and remapped 99689 legacy office_code records
+4_standardize_status_and_closure_rules,799037,799037,0,Standardized status (1595 null resolved by closure rule; 8277 Closed-without-date reclassified to Pending)
+5_deduplicate_request_id,799037,787055,11982,Deduplicated records on request_id retaining most complete record
+6_turnaround_time_validation_and_winsorization,787055,787055,0,"Cleaned 3168 invalid raw TATs, nulled 22 >365.0d glitches, flagged 47078 IQR outliers, Winsorized at 99.5th pct (139.0d)"

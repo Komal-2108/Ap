@@ -1,0 +1,16 @@
+{
+  "dataset_type": "Synthetic (reproducible simulation due to unavailability of 800k row-level Delhi municipal OGD dataset)",
+  "total_records": 800000,
+  "total_columns": 17,
+  "exact_duplicate_rows": 8498,
+  "duplicate_request_ids": 11995,
+  "unique_service_types_raw": 13,
+  "unique_departments_raw": 6,
+  "unique_districts_raw": 35,
+  "unique_office_codes_raw": 39,
+  "unique_status_values_raw": 23,
+  "unparseable_request_dates": 323,
+  "min_request_date": "2024-01-01",
+  "max_request_date": "2025-12-31",
+  "memory_mb": 612.44
+}
